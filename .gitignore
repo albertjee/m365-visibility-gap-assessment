@@ -1,0 +1,5 @@
+output/
+*.log
+assessment.config.json
+.DS_Store
+.vscode/

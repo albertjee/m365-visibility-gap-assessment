@@ -1,0 +1,45 @@
+{
+  "PolicyRows": [
+    {
+      "PolicyId": "p1",
+      "DisplayName": "Windows Compliance",
+      "IsAssigned": true,
+      "ODataType": "#microsoft.graph.windows10CompliancePolicy"
+    },
+    {
+      "PolicyId": "p2",
+      "DisplayName": "iOS Compliance",
+      "IsAssigned": false,
+      "ODataType": "#microsoft.graph.iosCompliancePolicy"
+    }
+  ],
+  "DeviceRows": [
+    {
+      "DeviceId": "d1",
+      "DeviceName": "PC-01",
+      "OperatingSystem": "Windows",
+      "ComplianceState": "compliant"
+    },
+    {
+      "DeviceId": "d2",
+      "DeviceName": "PC-02",
+      "OperatingSystem": "Windows",
+      "ComplianceState": "noncompliant"
+    },
+    {
+      "DeviceId": "d3",
+      "DeviceName": "iPhone",
+      "OperatingSystem": "iOS",
+      "ComplianceState": "unknown"
+    }
+  ],
+  "PolicyCount": 2,
+  "AssignedPolicyCount": 1,
+  "ManagedDeviceCount": 3,
+  "NonCompliantDeviceCount": 1,
+  "UnknownComplianceDeviceCount": 1,
+  "WindowsDeviceCount": 2,
+  "IosDeviceCount": 1,
+  "AndroidDeviceCount": 0,
+  "MacDeviceCount": 0
+}

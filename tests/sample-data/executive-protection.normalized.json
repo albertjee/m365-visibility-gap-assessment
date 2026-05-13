@@ -1,0 +1,45 @@
+{
+  "ExecutiveGroupName": "Protected Executives",
+  "ExecutiveGroupFound": true,
+  "ExecutiveCount": 2,
+  "HighRiskExecutiveCount": 1,
+  "PartialExecutiveCount": 1,
+  "ScoreRows": [
+    {
+      "UserId": "u-ceo",
+      "DisplayName": "CEO User",
+      "UserPrincipalName": "ceo@contoso.com",
+      "JobTitle": "Chief Executive Officer",
+      "Source": "ExecutiveGroup",
+      "HasAuthEvidence": true,
+      "IsMfaCapable": true,
+      "IsPasswordlessCapable": false,
+      "HasWeakAuthMethod": true,
+      "ExternalMailboxForwarding": true,
+      "ExternalInboxForwardingRuleCount": 0,
+      "HighRiskOAuthGrantCount": 1,
+      "AllUserCAPolicyCount": 0,
+      "RiskPoints": 90,
+      "Score": "High Risk",
+      "RiskReasons": "Weak MFA method registered; External mailbox forwarding; High-risk OAuth grants; No obvious all-user enabled CA coverage"
+    },
+    {
+      "UserId": "u-cfo",
+      "DisplayName": "CFO User",
+      "UserPrincipalName": "cfo@contoso.com",
+      "JobTitle": "Chief Financial Officer",
+      "Source": "TitleCandidate",
+      "HasAuthEvidence": true,
+      "IsMfaCapable": true,
+      "IsPasswordlessCapable": false,
+      "HasWeakAuthMethod": false,
+      "ExternalMailboxForwarding": false,
+      "ExternalInboxForwardingRuleCount": 0,
+      "HighRiskOAuthGrantCount": 0,
+      "AllUserCAPolicyCount": 1,
+      "RiskPoints": 5,
+      "Score": "Lower Observed Risk",
+      "RiskReasons": "Not passwordless capable"
+    }
+  ]
+}

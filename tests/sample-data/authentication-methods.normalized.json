@@ -1,0 +1,20 @@
+[
+  {
+    "UserId": "u1",
+    "UserPrincipalName": "admin@contoso.com",
+    "IsAdmin": true,
+    "IsMfaCapable": false,
+    "HasSms": false,
+    "HasVoice": false,
+    "IsPasswordlessCapable": false
+  },
+  {
+    "UserId": "u2",
+    "UserPrincipalName": "user@contoso.com",
+    "IsAdmin": false,
+    "IsMfaCapable": true,
+    "HasSms": true,
+    "HasVoice": false,
+    "IsPasswordlessCapable": false
+  }
+]

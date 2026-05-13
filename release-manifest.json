@@ -1,0 +1,667 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "64b31d4fabf17a1b34623537e6797a8dbc2f2cad852d0beca7cc10c480f1723b",
+    "bytes": 4614
+  },
+  {
+    "path": "CHANGELOG.md",
+    "sha256": "f60c4dbc57ecd7d49b66bce463932f27c0fe23ea55eb46d01d7ed159c5845553",
+    "bytes": 2793
+  },
+  {
+    "path": "LICENSE",
+    "sha256": "31fd0a34995e95b5e8f4c3c7bea84df1ec1ade8a05d8a5d0675474bba7742d63",
+    "bytes": 76
+  },
+  {
+    "path": "SECURITY.md",
+    "sha256": "83cf83b14700526e241a04be3d11e183fef751eb9e81f930d65e9510a0485f6c",
+    "bytes": 488
+  },
+  {
+    "path": "assessment.config.example.json",
+    "sha256": "cd1e3bd1565b21a508ebc0b57799bc36ff86479f12f58a9be0091e704c8a6475",
+    "bytes": 2038
+  },
+  {
+    "path": "Start-M365VisibilityGapAssessment.ps1",
+    "sha256": "248c88e90b964a90bdb861725a5aea2c7d2165d178baf6cc4c2d4ef6d175ac28",
+    "bytes": 14371
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "dfdfa2c155298a849215d838caffddd311b5a98089f13f347f582b11731b797b",
+    "bytes": 56
+  },
+  {
+    "path": "release-manifest.json",
+    "sha256": "ff1f9f35be65d7d4fb7e32be9212780a9ebfbeda99a4bb76d38efbcebbd0a42c",
+    "bytes": 20658
+  },
+  {
+    "path": "release-summary.json",
+    "sha256": "6f7f3b290eaea58eb227379e4e4854186bbc87b0b1765fee2833efab535d3252",
+    "bytes": 5115
+  },
+  {
+    "path": "qa-static-inspection.json",
+    "sha256": "4a56ee3b7d9e10ea5d7e012182dc01ecc6c0be7971425688595a7aac305a05fb",
+    "bytes": 3443
+  },
+  {
+    "path": "docs/architecture.md",
+    "sha256": "a211af5627ee5e5ce68054732e821d343883b60e81953fc4dd5d17a6620a6b88",
+    "bytes": 335
+  },
+  {
+    "path": "docs/finding-taxonomy.md",
+    "sha256": "c405747815dd1257fc153f05a7ed8b7d5517d5b4f9eadd90a22e7fcd141ac2a0",
+    "bytes": 260
+  },
+  {
+    "path": "docs/permission-model.md",
+    "sha256": "d9347d30a1bd84b02228e1c6df6ed9df63cda5561cc44cecc9a32109c6e6af41",
+    "bytes": 497
+  },
+  {
+    "path": "docs/enterprise-scale-collection.md",
+    "sha256": "15b097d19d1578eb2066104ad660dc0631f53b08cb704c15df2169d25a04ec58",
+    "bytes": 720
+  },
+  {
+    "path": "docs/licensing-and-limitations.md",
+    "sha256": "7d2497ff23c7cfca399b103380ada5728474b2def88f1f4780f9db87ca0156b7",
+    "bytes": 281
+  },
+  {
+    "path": "docs/consultant-report-guide.md",
+    "sha256": "9ea318a9b3cd3062127289cd76a1dce54f8a6b155ed3d9bcba1dfed9a9bf74a4",
+    "bytes": 406
+  },
+  {
+    "path": "docs/identity-collectors.md",
+    "sha256": "524fdce3e86dfb72b8ed3811f17461f38e87d069140be852d24c4d0a5c93557b",
+    "bytes": 973
+  },
+  {
+    "path": "docs/phishing-and-email-authentication.md",
+    "sha256": "ec66ebf8682c96c20dd1538d3cf0a4bb1eed2ed07ea4546a6a768feebf61841f",
+    "bytes": 983
+  },
+  {
+    "path": "docs/oauth-and-cross-tenant-access.md",
+    "sha256": "65e3a9a5b5fd352cafb39ab2d86ca34bc63a73f5e4ddeaeaf25b2cab4a6d7f02",
+    "bytes": 1121
+  },
+  {
+    "path": "docs/mailbox-persistence-and-bec.md",
+    "sha256": "62dfd9775cccae096456b2e87561b52ce60de29798bd148bc85c4be1c7cc472a",
+    "bytes": 976
+  },
+  {
+    "path": "docs/intune-device-and-mam.md",
+    "sha256": "750d041a11b6496bc8f10e80de0aceb2c3af4a0207fb235c573f5b5bd53644f1",
+    "bytes": 1416
+  },
+  {
+    "path": "docs/purview-and-audit-readiness.md",
+    "sha256": "50a74525b1bad6a6a109f8675a4250ac5484ca2a65c0a6b380e68c6e5f503b28",
+    "bytes": 1412
+  },
+  {
+    "path": "docs/executive-protection.md",
+    "sha256": "27aa74528e4090fbb38c1152823994bb025fc111774270b45cba3973edfee8f1",
+    "bytes": 1266
+  },
+  {
+    "path": "docs/release-notes-v1.0-rc1.md",
+    "sha256": "9ca85733cf9a3be8920dde9e1a3b3ed8fe81f985486ee1de01312ca0922b22e0",
+    "bytes": 1722
+  },
+  {
+    "path": "docs/operator-quickstart.md",
+    "sha256": "f252f2041d99759dc7b13365ef65cb6d99bd823f35c4f4db2efdc17abc37de55",
+    "bytes": 1205
+  },
+  {
+    "path": "docs/known-limitations.md",
+    "sha256": "b6439d3cb4b5ee04aa5f92dddeb6755bc4161c906e68f29783e2f270849ec2a8",
+    "bytes": 1946
+  },
+  {
+    "path": "docs/qa-notes-v1.0-rc2.md",
+    "sha256": "5dd2f36199f8f301e924af664b390f7b4b773c62269da14fe5a024df1b378bb1",
+    "bytes": 1589
+  },
+  {
+    "path": "docs/permission-matrix.md",
+    "sha256": "1aa03fef8aa7010b175c6199d4eebf030b953f38804d7a5a1620980723cf9655",
+    "bytes": 2292
+  },
+  {
+    "path": "docs/live-pilot-checklist.md",
+    "sha256": "09a23a0a85c3c3549104794a8a3546aba03c64df02949c5277e7093c1544bbb3",
+    "bytes": 1510
+  },
+  {
+    "path": "docs/pilot-runbook.md",
+    "sha256": "1e24c0e854d64bfdd0980587f1e24562e943deccac417d7c9bf4842eed4d4555",
+    "bytes": 1544
+  },
+  {
+    "path": "docs/troubleshooting.md",
+    "sha256": "6c4936c314dfaf1e5f763536cbcc8b69654e6266755c3743f956ceb82887e70b",
+    "bytes": 1582
+  },
+  {
+    "path": "docs/static-inspection-checklist.md",
+    "sha256": "21bdb5fbcc0df31a9593fb55d71cc9bc2658431d391264e44aa030d958fa26d3",
+    "bytes": 899
+  },
+  {
+    "path": "docs/pilot-results-template.md",
+    "sha256": "31f7397e118eaba331c3d0bffbb0d36bf84a8d205fa59f8b24b5ec5660891a87",
+    "bytes": 1897
+  },
+  {
+    "path": "docs/repository-handoff-checklist.md",
+    "sha256": "89225178c475437331d1864e7aaacc8ed7abf76022efdea85d0a79cb29ba3edc",
+    "bytes": 1263
+  },
+  {
+    "path": "tools/Test-M365AssessmentSmoke.ps1",
+    "sha256": "9149cb706b32134cebb9d97fa70da0afee2278a46f66c9a9c8ce4b33296ac231",
+    "bytes": 1596
+  },
+  {
+    "path": "tools/Clear-M365AssessmentOutput.ps1",
+    "sha256": "7c47c8dbb63c4fd1ceab8f36447d9a1c5b3c5569b909e7749d7b7f3ac97fdaf0",
+    "bytes": 535
+  },
+  {
+    "path": "tools/Validate-M365AssessmentConfig.ps1",
+    "sha256": "5db22c3f733d27fcb6ea0e26db364787d1193db7c30b179e7a5b09208d989c82",
+    "bytes": 3534
+  },
+  {
+    "path": "tools/Invoke-M365AssessmentLocalValidation.ps1",
+    "sha256": "0b0d1cdcaca09fc0cf70ef7741fe374852001f08f7c4fa5b7c85f6e8003eebe2",
+    "bytes": 1273
+  },
+  {
+    "path": "configs/pilot.identity-only.config.json",
+    "sha256": "dcba868bc818b33ca07aa2825c733ca95dfcc771ba320ca50a7ae00a33169b90",
+    "bytes": 2049
+  },
+  {
+    "path": "configs/pilot.phishing-bec.config.json",
+    "sha256": "c5b852754b378bb30d6dd9ba287c318abfec6884aee81b89d2d78d93994ccf76",
+    "bytes": 2059
+  },
+  {
+    "path": "configs/pilot.full.config.json",
+    "sha256": "5612fcb45efb97dbb40d46ec4a4324fc455329a71b8a48b042a3a5d1de78a23f",
+    "bytes": 2039
+  },
+  {
+    "path": ".github/pull_request_template.md",
+    "sha256": "46605c160bdf99a9842f19278a69f332108114a5a492ed3130c86c48cf3c1e6f",
+    "bytes": 876
+  },
+  {
+    "path": ".github/workflows/pester.yml",
+    "sha256": "8f0c9cde0261a0bafaf23bc9eef076ca0dd622e1127092e52f15ff586805e43d",
+    "bytes": 1117
+  },
+  {
+    "path": ".github/workflows/codeql.yml",
+    "sha256": "9814bc9877af51e393226252d8311c10f78ddc582bed8e6555a293f48bf86adf",
+    "bytes": 812
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "sha256": "f5239ddc24120b083885e45585afb0c8a511191485dc03596e06c68d52364fb4",
+    "bytes": 1198
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/pilot_validation.md",
+    "sha256": "69d6e385f913c4253a59444a7b1c030feedd6c644e06090d21ac0e0e10654723",
+    "bytes": 1049
+  },
+  {
+    "path": "modules/Connectors/Connect-M365Assessment.ps1",
+    "sha256": "56d3ebbf297d6872c59207f17e6dd10fc3fa00dd46c692296b5a3dc2266ab0db",
+    "bytes": 982
+  },
+  {
+    "path": "modules/Connectors/Connect-M365ExchangeAssessment.ps1",
+    "sha256": "bf8cc6834911aa785173f3e11c6834e4b2992a8a039e05d706d65e4425468ee1",
+    "bytes": 1135
+  },
+  {
+    "path": "modules/Connectors/Connect-M365PurviewAssessment.ps1",
+    "sha256": "da75e835fbef29af30422ad3ff2606712ae3895123121a469b6c3d4bdfbdc45e",
+    "bytes": 1107
+  },
+  {
+    "path": "modules/Collectors/Collect-TenantMetadata.ps1",
+    "sha256": "fd5f562bbd2996bb677280576d1ae0451ff44988281cd588f6ed657481578318",
+    "bytes": 1429
+  },
+  {
+    "path": "modules/Collectors/Collect-ConditionalAccess.ps1",
+    "sha256": "fa010630f76f824e0ca1877251d2504f988e237eea7a24563821fed724445373",
+    "bytes": 1636
+  },
+  {
+    "path": "modules/Collectors/Collect-LicenseCapability.ps1",
+    "sha256": "1f0b6c97dfed067be65153aad976995fc4926407a13c4b3710936c892d09979a",
+    "bytes": 2244
+  },
+  {
+    "path": "modules/Collectors/Collect-AuthenticationMethods.ps1",
+    "sha256": "5a24c8e85b60d8d359f84b06c93e189c51cca6629ead8fc67f3d4b2ed032c117",
+    "bytes": 1967
+  },
+  {
+    "path": "modules/Collectors/Collect-PrivilegedAccess.ps1",
+    "sha256": "271e9bfc4f3ff9fd9301c3b1aa62292c989e280a165d8cdc0e8d43b4ec4365a9",
+    "bytes": 2331
+  },
+  {
+    "path": "modules/Collectors/Collect-BreakGlassReadiness.ps1",
+    "sha256": "dbb52b42b7474d93e8e23973801cb878092977a7c38f29ab301ed9c3e0015cd9",
+    "bytes": 2851
+  },
+  {
+    "path": "modules/Collectors/Collect-DefenderPhishing.ps1",
+    "sha256": "c7a7d81fb90bc6bc1f4dd4e5cdd4a814a5efff2c1c74a80b88ddf638c11c2b03",
+    "bytes": 3496
+  },
+  {
+    "path": "modules/Collectors/Collect-EmailAuthentication.ps1",
+    "sha256": "219617f7e20bf18d06eaa69532955588ae327bb1ad5583ded0cc0d057ee2fc83",
+    "bytes": 3296
+  },
+  {
+    "path": "modules/Collectors/Collect-OAuthConsent.ps1",
+    "sha256": "e22d7bb345e814f8671e796cd3fba74ab0ad78eec37f9eea35d770f5def5a860",
+    "bytes": 3030
+  },
+  {
+    "path": "modules/Collectors/Collect-CrossTenantAccess.ps1",
+    "sha256": "3eedc9c2af7da4aa10a3c2a98cf10b5c386d2f5c49bcb3467f12d638e89c08ea",
+    "bytes": 2468
+  },
+  {
+    "path": "modules/Collectors/Collect-MailboxPersistence.ps1",
+    "sha256": "164efdca1c6c9127a4bafb906f89eb33255d4c4da043c3ec65e955702385a843",
+    "bytes": 4227
+  },
+  {
+    "path": "modules/Collectors/Collect-IntuneCompliance.ps1",
+    "sha256": "9ca57b110e52b661dc841d965eb4c28a9ff105e090fd6b559c741c569a9e760e",
+    "bytes": 3499
+  },
+  {
+    "path": "modules/Collectors/Collect-IntuneAppProtection.ps1",
+    "sha256": "2a714475efb708fb0e120622721a1639a49ceee78d1a9a289f4859082d919172",
+    "bytes": 3227
+  },
+  {
+    "path": "modules/Collectors/Collect-PurviewProtection.ps1",
+    "sha256": "76da29879fd6c46da0ef64fcd925974ecef6fa2739d0497bcd0b6ec0fdf08017",
+    "bytes": 2018
+  },
+  {
+    "path": "modules/Collectors/Collect-AuditReadiness.ps1",
+    "sha256": "d92da780ee7ec431e528d849ea96b0e3f2eede798185ce26af5ee8fe248749d0",
+    "bytes": 4290
+  },
+  {
+    "path": "modules/Collectors/Collect-ExecutiveProtection.ps1",
+    "sha256": "304028493980e18551dee5cc4aa4dfadf382b646ec02fe4978cf385d60fa3452",
+    "bytes": 4223
+  },
+  {
+    "path": "modules/Normalizers/Normalize-ConditionalAccess.ps1",
+    "sha256": "708e27d8a7cd19af1ec829cb86e19f6102a1f23a863ac842c62a6e5e53588b10",
+    "bytes": 3007
+  },
+  {
+    "path": "modules/Normalizers/Normalize-AuthenticationMethods.ps1",
+    "sha256": "52d851238916d3ccfa450acce0e31346d45159d2ec53808608f4d50449c519f6",
+    "bytes": 1985
+  },
+  {
+    "path": "modules/Normalizers/Normalize-PrivilegedAccess.ps1",
+    "sha256": "5159df0c326cc1fea625a75bc6b353cfbdb0ac2dad80a69439674074035a8ae2",
+    "bytes": 2647
+  },
+  {
+    "path": "modules/Normalizers/Normalize-BreakGlassReadiness.ps1",
+    "sha256": "45aec93d2c059a4936a66e57a9c3219a660abf0e510a2a01fda40ecfc5337aa2",
+    "bytes": 2130
+  },
+  {
+    "path": "modules/Normalizers/Normalize-DefenderPhishing.ps1",
+    "sha256": "1b65c1af4b498fb85679c90e966f184f78ae881d2bbfeab1a4b346770cca46a3",
+    "bytes": 2009
+  },
+  {
+    "path": "modules/Normalizers/Normalize-EmailAuthentication.ps1",
+    "sha256": "e424ac0751d77c94e3fadb14569cbb328edcece37a31e8c4b32ffc5ba7299128",
+    "bytes": 2505
+  },
+  {
+    "path": "modules/Normalizers/Normalize-OAuthConsent.ps1",
+    "sha256": "dbc37dde312a0812603dbb5dab118297976594337fd1e81578dbf0a75e720da5",
+    "bytes": 3536
+  },
+  {
+    "path": "modules/Normalizers/Normalize-CrossTenantAccess.ps1",
+    "sha256": "ef30e51e03a6d044e8b6c8148ca0fd23fb1bfa6d4eec88392e04b197a2623ced",
+    "bytes": 2333
+  },
+  {
+    "path": "modules/Normalizers/Normalize-MailboxPersistence.ps1",
+    "sha256": "a8de32ff04d36c34a871dfb0bd2cb6855cd40c7b06b9520b60331115524137e7",
+    "bytes": 4999
+  },
+  {
+    "path": "modules/Normalizers/Normalize-IntuneCompliance.ps1",
+    "sha256": "5801a803438b5741b94bd93ee69c33c78b2176da1c6c81bd927842b647983115",
+    "bytes": 2884
+  },
+  {
+    "path": "modules/Normalizers/Normalize-IntuneAppProtection.ps1",
+    "sha256": "15d20147bb11425b8de031ffe7ee4f38a3cf0d8d9415e5b0589fb371579b1d29",
+    "bytes": 2612
+  },
+  {
+    "path": "modules/Normalizers/Normalize-PurviewProtection.ps1",
+    "sha256": "aeaf56204b8fb9a05101396157738e0225885e93bc327ffd75e592c8db71ce2c",
+    "bytes": 2909
+  },
+  {
+    "path": "modules/Normalizers/Normalize-AuditReadiness.ps1",
+    "sha256": "78fede53f35c15a8d8488aca2d87c2e5a0f23d937af97fbfc767db741cc7056b",
+    "bytes": 1594
+  },
+  {
+    "path": "modules/Normalizers/Normalize-ExecutiveProtection.ps1",
+    "sha256": "c1259b7893d0f1e3fea4d399d3992cc091a961c2cbb9ae36e85a99a3e1d7d1c5",
+    "bytes": 5620
+  },
+  {
+    "path": "modules/Findings/New-M365AssessmentFinding.ps1",
+    "sha256": "2dfb401ff2348448bf87e9f9277d813c91ab134ba1b027714973a9ff0aa2c3a2",
+    "bytes": 1695
+  },
+  {
+    "path": "modules/Findings/rules.conditionalaccess.ps1",
+    "sha256": "d196a08a230f511b45c656f0df634ec8c4b68d358e4f7d37d21dd6bf9e75a723",
+    "bytes": 7811
+  },
+  {
+    "path": "modules/Findings/rules.authenticationmethods.ps1",
+    "sha256": "0bc33db059ba8b4256ab05ebabb3ffa5adef23a324e9580f4fc67f3a5897f19f",
+    "bytes": 4400
+  },
+  {
+    "path": "modules/Findings/rules.privilegedaccess.ps1",
+    "sha256": "490c0cdc301eca0b2ef1f5a04158628a37cadd67e238ac59eb1ad49fabd59597",
+    "bytes": 2604
+  },
+  {
+    "path": "modules/Findings/rules.breakglass.ps1",
+    "sha256": "dfc79e71492cb60da9a9d1373ee2d70dc890fa52c498dc2dc0b36bf1d7c9eaf5",
+    "bytes": 4345
+  },
+  {
+    "path": "modules/Findings/rules.defenderphishing.ps1",
+    "sha256": "1dae55825dd8b9b3c535da9740cf545de466f842795c48c7208a9e90f74bb486",
+    "bytes": 4072
+  },
+  {
+    "path": "modules/Findings/rules.emailauthentication.ps1",
+    "sha256": "67dc32a94bc4e9aab87d34a3d69a9d81c2b3f7a75727121f871d77a1edab3516",
+    "bytes": 4982
+  },
+  {
+    "path": "modules/Findings/rules.oauthconsent.ps1",
+    "sha256": "6031703e3d77ab7856deccef677cb548262a4e576ad603940d3f1bd598c30081",
+    "bytes": 3889
+  },
+  {
+    "path": "modules/Findings/rules.crosstenantaccess.ps1",
+    "sha256": "a6296354b123785d2838a580dcfaee66c1c538a1bd55a8f390c88a1e63d3a7f7",
+    "bytes": 4166
+  },
+  {
+    "path": "modules/Findings/rules.mailboxpersistence.ps1",
+    "sha256": "c5a6ddc08220c6d9cee7adab1e501991c45ce39c35eb734cf63d480bae3b35cd",
+    "bytes": 6282
+  },
+  {
+    "path": "modules/Findings/rules.intunecompliance.ps1",
+    "sha256": "ec7ac78ed405a57c7634e4eb7e031b8ab8de1f25ca3b78e46833852539fb4647",
+    "bytes": 3911
+  },
+  {
+    "path": "modules/Findings/rules.intuneappprotection.ps1",
+    "sha256": "53a74afe48358106211017dddb2203e23e03781e51e7d724f14cf5dd021dd8c9",
+    "bytes": 4622
+  },
+  {
+    "path": "modules/Findings/rules.purviewprotection.ps1",
+    "sha256": "503444a63c3afb0c11acfd4e4b690ead398d420a848e3f7e908aac815f148b0c",
+    "bytes": 4463
+  },
+  {
+    "path": "modules/Findings/rules.auditreadiness.ps1",
+    "sha256": "72099881ed5e117f4ff51d140233aeb3b0fa1c4dd5160aa42c6403c7e49a1eff",
+    "bytes": 3716
+  },
+  {
+    "path": "modules/Findings/rules.executiveprotection.ps1",
+    "sha256": "95df4212f8ed98c6ce2c04ae4af5124b32fe662c97ed012dafdca8c51fe34ba7",
+    "bytes": 6008
+  },
+  {
+    "path": "modules/Reporting/New-FindingsCsv.ps1",
+    "sha256": "3ab827ec21b91ef7134d44e608b8f5a39932da35bf45b9256db94a5cd2fd17e6",
+    "bytes": 528
+  },
+  {
+    "path": "modules/Reporting/New-MarkdownReport.ps1",
+    "sha256": "29e5de4b0419478400e2f5c208cd98a540700f8602c3a8cada05b923c1d71744",
+    "bytes": 7351
+  },
+  {
+    "path": "modules/Reporting/New-EvidenceManifest.ps1",
+    "sha256": "bb3010a509ce7c82189a0db5c4f61a6cce7666bfbb90896757338366ff43a4b3",
+    "bytes": 1049
+  },
+  {
+    "path": "modules/Utilities/New-AssessmentRunContext.ps1",
+    "sha256": "dbd9677a1ef62d9a5efa58c9fd2cc87c45db65ca8f74291f0e3c6b809846af80",
+    "bytes": 1383
+  },
+  {
+    "path": "modules/Utilities/Write-AssessmentLog.ps1",
+    "sha256": "2762f9528e2acf2e53eca2ccf26412e13998a6a7d56094a0d75dfc44411ba0b2",
+    "bytes": 555
+  },
+  {
+    "path": "modules/Utilities/Test-RequiredModules.ps1",
+    "sha256": "bc338f6fe8333d2fd012bb76381b465d20b4942963fad4e17e60b317a1e2eeb8",
+    "bytes": 590
+  },
+  {
+    "path": "modules/Utilities/Export-JsonSafe.ps1",
+    "sha256": "f4f16f50636375bfc90ae76fc5331ae0a16eb49ead3650a6082ff7ad744e5273",
+    "bytes": 452
+  },
+  {
+    "path": "modules/Utilities/Invoke-M365GraphPagedRequest.ps1",
+    "sha256": "4c6768de4ccda60876d13061937e90ac32f73cc1e9cdd4929c5ea7cf5f3aefa4",
+    "bytes": 2845
+  },
+  {
+    "path": "modules/Utilities/New-CollectorResult.ps1",
+    "sha256": "da391886d5b74213f6a73a3973cef46cd49b278ea166a6992a8d8799e027c818",
+    "bytes": 1038
+  },
+  {
+    "path": "modules/Utilities/Test-AssessmentPermissions.ps1",
+    "sha256": "bc69a1802db8d1dd70dfa99e942a1be2a11cf28c993b905fb9f374d51bdccd0d",
+    "bytes": 799
+  },
+  {
+    "path": "tests/unit/ConditionalAccess.Tests.ps1",
+    "sha256": "a02bdba0469d2a602e78e38eb1891f40af8fab03dc66b4628903745a4bcb4c46",
+    "bytes": 4503
+  },
+  {
+    "path": "tests/unit/AuthenticationMethods.Tests.ps1",
+    "sha256": "e7bb2584ee69ebf17e006da2040b6e3b7ff5db2863632c29de4cbd79815bc74d",
+    "bytes": 1532
+  },
+  {
+    "path": "tests/unit/PrivilegedAccess.Tests.ps1",
+    "sha256": "b6315152924938f7f648da9c272baeb02828981a1190d82c893c1e2344688e2a",
+    "bytes": 1215
+  },
+  {
+    "path": "tests/unit/BreakGlass.Tests.ps1",
+    "sha256": "a9bee3e7dd3d7817e8cbf86c05dc9a76e277a0afeb0d79391c5c0299a7d373d7",
+    "bytes": 1828
+  },
+  {
+    "path": "tests/unit/DefenderPhishing.Tests.ps1",
+    "sha256": "8fb03a6ce50feda11d0f0c29cf46eb99ed94bc758da54f37579d6c48c446f174",
+    "bytes": 2085
+  },
+  {
+    "path": "tests/unit/EmailAuthentication.Tests.ps1",
+    "sha256": "399ce85d5982e233146adf418a8df339082da4c091ccc4e4bbd3a9158f31145a",
+    "bytes": 1978
+  },
+  {
+    "path": "tests/unit/OAuthConsent.Tests.ps1",
+    "sha256": "616441f71467eff76efde6dc4002833e10e5b143d7df87e0e648ae1e196216fe",
+    "bytes": 2116
+  },
+  {
+    "path": "tests/unit/CrossTenantAccess.Tests.ps1",
+    "sha256": "6511fc05bc41533072bf4a888ee3e3e3651b5eba1ec0fea58d92d8636ce66a79",
+    "bytes": 2147
+  },
+  {
+    "path": "tests/unit/MailboxPersistence.Tests.ps1",
+    "sha256": "6c280275454c834ead9fbbf1ef74b8073c259f9afc13cb9b208a51fd2b7c75e1",
+    "bytes": 2764
+  },
+  {
+    "path": "tests/unit/IntuneCompliance.Tests.ps1",
+    "sha256": "cc1414414fbeecb78b47675688227d9854a9a74d7cd91a51a22122e364d82cd9",
+    "bytes": 1675
+  },
+  {
+    "path": "tests/unit/IntuneAppProtection.Tests.ps1",
+    "sha256": "8a7b16580b2e139ca313867980d73954699f0b58bbf95e27bea036c119a0fadd",
+    "bytes": 1724
+  },
+  {
+    "path": "tests/unit/PurviewProtection.Tests.ps1",
+    "sha256": "e3fe96bcea76a2cefc95bd5baaad75ed5d98ac6de7684bf019643fa41f0f59b2",
+    "bytes": 1786
+  },
+  {
+    "path": "tests/unit/AuditReadiness.Tests.ps1",
+    "sha256": "417d9eb8b3efb8b5c1fff92506cd290baf887a5b35106c60d73c0fefcb4b90f9",
+    "bytes": 1840
+  },
+  {
+    "path": "tests/unit/ExecutiveProtection.Tests.ps1",
+    "sha256": "84a77fcb2ce858a8db57e79babd69e49af9a2e0e4de0782df89a4277986cbfec",
+    "bytes": 2695
+  },
+  {
+    "path": "tests/sample-data/conditional-access-reportonly.normalized.json",
+    "sha256": "f2799d415f6fdc55209dda6e7d598579822d956853ac47d350fbdbf0282a8b8a",
+    "bytes": 338
+  },
+  {
+    "path": "tests/sample-data/authentication-methods.normalized.json",
+    "sha256": "e43691213a006a25d98713c4db7453f501bd43d7d7568e154e14705ab330a028",
+    "bytes": 404
+  },
+  {
+    "path": "tests/sample-data/privileged-access.normalized.json",
+    "sha256": "68776f55c0fe3b54bf6dd20cf1521ca81670ea75890dfb2c0c03235bf34d3441",
+    "bytes": 234
+  },
+  {
+    "path": "tests/sample-data/breakglass-readiness.normalized.json",
+    "sha256": "f3090ca122a20f6a1786f7c6a91602fd7b769c31b527199b54c8319ea335725c",
+    "bytes": 185
+  },
+  {
+    "path": "tests/sample-data/defender-phishing.normalized.json",
+    "sha256": "b8830db54789955dd8247b07acfd5bbb1340ed9e59aee7d31d10141c72de439a",
+    "bytes": 349
+  },
+  {
+    "path": "tests/sample-data/email-authentication.normalized.json",
+    "sha256": "17b658114764e06bf594cb81c0b65015c60130c9b01e1a37cefab6890dd7674c",
+    "bytes": 562
+  },
+  {
+    "path": "tests/sample-data/oauth-consent.normalized.json",
+    "sha256": "412d323f52be8b6e5e226cffcb0bd7052c0d5833ad46ae523726b6755b72db52",
+    "bytes": 541
+  },
+  {
+    "path": "tests/sample-data/cross-tenant-access.normalized.json",
+    "sha256": "066af2561c0e92f9abef3b11c7af5afc476bd10319ea4820ecd8a27b5491d4c1",
+    "bytes": 365
+  },
+  {
+    "path": "tests/sample-data/mailbox-persistence.normalized.json",
+    "sha256": "39dc1fca50e69b65e7c147a02df543ca9da18a73ce3958ad34dbdd33dcc245af",
+    "bytes": 1296
+  },
+  {
+    "path": "tests/sample-data/intune-compliance.normalized.json",
+    "sha256": "f8c9763f6ead5ab8e57a7915f0d6c48d584d7e398b7cb7374b93a06a9d6cdf02",
+    "bytes": 1036
+  },
+  {
+    "path": "tests/sample-data/intune-app-protection.normalized.json",
+    "sha256": "70f3718cf13263a9f83ca81019f200c02d9bb5486a39b489347e29f9e0e5760d",
+    "bytes": 441
+  },
+  {
+    "path": "tests/sample-data/purview-protection.normalized.json",
+    "sha256": "73a34ce22ad5d43384c98744e94a691493b6a2250cdb8301d2847dea5a8e5f60",
+    "bytes": 641
+  },
+  {
+    "path": "tests/sample-data/audit-readiness.normalized.json",
+    "sha256": "f76be4965dc15b8b9172b982f955953faf2d63198169940ca38cac95645ac140",
+    "bytes": 401
+  },
+  {
+    "path": "tests/sample-data/executive-protection.normalized.json",
+    "sha256": "0189b92760c4305fe67e2b15483db8a4bc2cccfd6dc3bccbf27c94ec4605337c",
+    "bytes": 1455
+  },
+  {
+    "path": "tests/sample-data/smoke.assessment.config.json",
+    "sha256": "47a5a77594a5827ccf258c8a0cfb4f59e7b6986bcfe6d4390314f102efc36d89",
+    "bytes": 1860
+  }
+]

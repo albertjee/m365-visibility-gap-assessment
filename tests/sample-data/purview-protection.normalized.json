@@ -1,0 +1,32 @@
+{
+  "LabelCount": 2,
+  "LabelPolicyCount": 1,
+  "EnabledLabelPolicyCount": 1,
+  "DlpPolicyCount": 2,
+  "EnabledDlpPolicyCount": 2,
+  "DlpRuleCount": 1,
+  "DlpPoliciesInSimulationOrTestCount": 1,
+  "LabelPolicyRows": [
+    {
+      "Name": "Default Labels",
+      "Enabled": true,
+      "Mode": ""
+    }
+  ],
+  "DlpPolicyRows": [
+    {
+      "Name": "PCI DLP",
+      "Enabled": true,
+      "Mode": "TestWithoutNotifications",
+      "RuleCount": 1,
+      "AppearsSimulationOrTest": true
+    },
+    {
+      "Name": "HR DLP",
+      "Enabled": true,
+      "Mode": "Enforce",
+      "RuleCount": 0,
+      "AppearsSimulationOrTest": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ActiveAssignments": [
+    {
+      "RoleName": "Global Administrator",
+      "IsGlobalAdmin": true,
+      "IsCriticalRole": true,
+      "PrincipalId": "u1"
+    }
+  ],
+  "EligibleAssignments": [],
+  "PIMEligibilityVisible": false
+}

@@ -1,0 +1,12 @@
+{
+  "AntiPhishPolicyCount": 1,
+  "AntiPhishRuleCount": 1,
+  "SafeLinksPolicyCount": 0,
+  "SafeLinksRuleCount": 0,
+  "SafeAttachmentPolicyCount": 1,
+  "SafeAttachmentRuleCount": 1,
+  "UserImpersonationPolicyCount": 0,
+  "DomainImpersonationPolicyCount": 1,
+  "TenantAllowBlockListItemCount": 2,
+  "EvidenceFile": "output/raw/defender-phishing.json"
+}

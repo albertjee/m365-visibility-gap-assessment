@@ -1,0 +1,11 @@
+{
+  "PartnerPolicyCount": 0,
+  "InboundUsersAccessType": "allowed",
+  "OutboundUsersAccessType": "allowed",
+  "InboundAppsAccessType": "allowed",
+  "OutboundAppsAccessType": "allowed",
+  "TrustsExternalMfa": true,
+  "TrustsExternalCompliantDevice": false,
+  "TrustsExternalHybridAzureAdJoinedDevice": false,
+  "EvidenceFile": "output/raw/cross-tenant-access.json"
+}

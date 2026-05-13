@@ -1,0 +1,19 @@
+[
+  {
+    "DomainName": "contoso.com",
+    "SpfPresent": true,
+    "SpfRecord": "v=spf1 include:spf.protection.outlook.com ~all",
+    "SpfHardFail": false,
+    "SpfSoftFail": true,
+    "DkimConfigPresent": true,
+    "DkimEnabled": false,
+    "Selector1Present": false,
+    "Selector2Present": false,
+    "DmarcPresent": true,
+    "DmarcRecord": "v=DMARC1; p=none; rua=mailto:dmarc@contoso.com; pct=100",
+    "DmarcPolicy": "none",
+    "DmarcPct": "100",
+    "DmarcRua": "mailto:dmarc@contoso.com",
+    "EvidenceFile": "output/raw/email-authentication.json"
+  }
+]

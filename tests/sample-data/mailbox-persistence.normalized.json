@@ -1,0 +1,46 @@
+{
+  "MailboxRows": [
+    {
+      "DisplayName": "CEO Mailbox",
+      "UserPrincipalName": "ceo@contoso.com",
+      "PrimarySmtpAddress": "ceo@contoso.com",
+      "HasForwarding": true,
+      "ExternalForwardingDetected": true,
+      "ForwardingSmtpAddress": "attacker@example.net",
+      "DeliverToMailboxAndForward": true,
+      "SendOnBehalfCount": 1,
+      "SendOnBehalfTo": "assistant@contoso.com",
+      "EvidenceFile": "output/raw/mailbox-persistence.json"
+    }
+  ],
+  "InboxRuleRows": [
+    {
+      "MailboxOwnerId": "ceo@contoso.com",
+      "RuleName": "invoice processing",
+      "Enabled": true,
+      "HasForwardOrRedirect": true,
+      "ExternalForwardOrRedirect": true,
+      "ForwardTo": "external@example.net",
+      "DeleteMessage": false,
+      "MoveToFolder": "",
+      "MarkAsRead": false,
+      "EvidenceFile": "output/raw/mailbox-persistence.json"
+    }
+  ],
+  "FullAccessRows": [
+    {
+      "Identity": "ceo@contoso.com",
+      "User": "delegate@contoso.com",
+      "AccessRights": "FullAccess",
+      "EvidenceFile": "output/raw/mailbox-persistence.json"
+    }
+  ],
+  "SendAsRows": [
+    {
+      "Identity": "ceo@contoso.com",
+      "Trustee": "delegate@contoso.com",
+      "AccessRights": "SendAs",
+      "EvidenceFile": "output/raw/mailbox-persistence.json"
+    }
+  ]
+}

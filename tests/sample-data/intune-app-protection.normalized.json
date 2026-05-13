@@ -1,0 +1,20 @@
+{
+  "PolicyRows": [
+    {
+      "PolicyId": "m1",
+      "DisplayName": "iOS MAM",
+      "IsAssigned": true,
+      "IsIosPolicy": true,
+      "IsAndroidPolicy": false,
+      "PinRequired": true,
+      "SaveAsBlocked": false
+    }
+  ],
+  "PolicyCount": 1,
+  "AssignedPolicyCount": 1,
+  "IosPolicyCount": 1,
+  "AndroidPolicyCount": 0,
+  "PinRequiredPolicyCount": 1,
+  "SaveAsBlockedPolicyCount": 0,
+  "TargetedManagedAppConfigurationCount": 0
+}

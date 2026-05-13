@@ -1,0 +1,16 @@
+{
+  "UnifiedAuditSampleCount": 0,
+  "SignInSampleCount": 25,
+  "DirectoryAuditSampleCount": 10,
+  "MailboxAuditSampleCount": 50,
+  "MailboxAuditDisabledCount": 3,
+  "AdminAuditConfigVisible": true,
+  "MailboxAuditRows": [
+    {
+      "DisplayName": "User One",
+      "UserPrincipalName": "user1@contoso.com",
+      "AuditEnabled": false
+    }
+  ],
+  "EvidenceFile": "output/raw/audit-readiness.json"
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "PolicyId": "sample-ca-001",
+    "PolicyName": "Require MFA for All Users",
+    "State": "enabledForReportingButNotEnforced",
+    "SessionControlsPresent": false,
+    "ExclusionCount": 0,
+    "UsesMfa": true,
+    "GrantControls": "mfa",
+    "ClientAppTypes": "all",
+    "EvidenceFile": "output/raw/conditional-access.json"
+  }
+]

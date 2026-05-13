@@ -1,0 +1,9 @@
+[
+  {
+    "ConfiguredUserPrincipalName": "breakglass1@contoso.com",
+    "Found": true,
+    "IsCloudOnly": true,
+    "HasPrivilegedRoleAssignment": true,
+    "RecentSignInCount": 0
+  }
+]

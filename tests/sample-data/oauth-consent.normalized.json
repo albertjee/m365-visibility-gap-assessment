@@ -1,0 +1,20 @@
+{
+  "OAuthGrantRows": [
+    {
+      "GrantId": "grant1",
+      "ClientDisplayName": "Unverified Mail Reader",
+      "ConsentType": "Principal",
+      "Scope": "Mail.Read offline_access",
+      "HighRiskScopes": "Mail.Read;offline_access",
+      "HighRiskScopeCount": 2,
+      "HasOfflineAccess": true,
+      "VerifiedPublisher": "",
+      "IsPublisherVerified": false
+    }
+  ],
+  "ServicePrincipalRows": [],
+  "PermissionGrantPolicyIdsAssignedToDefaultUserRole": [
+    "microsoft-user-default-low"
+  ],
+  "UserConsentAppearsAllowed": true
+}
